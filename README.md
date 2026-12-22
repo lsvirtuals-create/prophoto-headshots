@@ -16,6 +16,3 @@ Landing site for **ProPhoto AI Headshots**, a native Android AI headshot app by 
 - https://lsvirtuals-create.github.io/prophoto-headshots/linkedin-headshot-android/
 - https://lsvirtuals-create.github.io/prophoto-headshots/ai-headshot-no-subscription/
 - https://lsvirtuals-create.github.io/prophoto-headshots/private-ai-headshot-no-signup/
-- https://lsvirtuals-create.github.io/prophoto-headshots/prophoto-ai-vs-remini/
-- https://lsvirtuals-create.github.io/prophoto-headshots/prophoto-ai-vs-aragon-ai/
-- https://lsvirtuals-create.github.io/prophoto-headshots/prophoto-ai-vs-headshotpro/
